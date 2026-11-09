@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.paradigm_city" name="paradigm_city Repository" version="1.0.0" provider-name="paradigm_city">
+    <extension point="xbmc.addon.repository" name="paradigm_city Repository">
+        <dir>
+            <info compressed="false">https://paradigm-city.github.io/repository.paradigm_city/addons.xml</info>
+            <checksum>https://paradigm-city.github.io/repository.paradigm_city/addons.xml.md5</checksum>
+            <datadir zip="true">https://paradigm-city.github.io/repository.paradigm_city/</datadir>
+            <hashes>sha256</hashes>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">paradigm_city add-on repository</summary>
+        <summary lang="de_DE">paradigm_city Add-on-Repository</summary>
+        <description lang="en_GB">Kodi add-ons modified by paradigm_city, including a modified YouTube plugin.</description>
+        <description lang="de_DE">Von paradigm_city modifizierte Kodi-Add-ons, darunter ein modifiziertes YouTube-Plugin.</description>
+        <platform>all</platform>
+        <license>GPL-2.0-only</license>
+        <source>https://github.com/paradigm-city/repository.paradigm_city</source>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
