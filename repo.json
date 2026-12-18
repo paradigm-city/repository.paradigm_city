@@ -8,7 +8,7 @@
     {
       "type": "git",
       "path": "../../../AppData/Roaming/Kodi/addons/plugin.video.youtube",
-      "ref": "paradigm-addon-id",
+      "ref": "master",
       "require_version_suffix": "+paradigm."
     }
   ]
