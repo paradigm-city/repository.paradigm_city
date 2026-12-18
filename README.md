@@ -6,7 +6,7 @@ publishes:
 | Add-on | Source |
 | --- | --- |
 | `repository.paradigm_city` | [repository.paradigm_city/](repository.paradigm_city/) in this project |
-| `plugin.video.youtube-paradigm` — "YouTube (paradigm)" | the `paradigm-city/plugin.video.youtube` fork, branch set in [repo.json](repo.json) |
+| `plugin.video.youtube-paradigm` — "YouTube-P" | the `paradigm-city/plugin.video.youtube` fork, branch set in [repo.json](repo.json) |
 
 The repository is served by GitHub Pages from the `docs/` folder:
 <https://paradigm-city.github.io/repository.paradigm_city/>
@@ -15,7 +15,7 @@ The repository is served by GitHub Pages from the `docs/` folder:
 
 1. Settings → File manager → Add source → `https://paradigm-city.github.io/repository.paradigm_city/`
 2. Add-ons → Install from zip file → pick that source → `repository.paradigm_city-<version>.zip`
-3. Add-ons → Install from repository → paradigm_city Repository → Video add-ons → YouTube (paradigm)
+3. Add-ons → Install from repository → paradigm_city Repository → Video add-ons → YouTube-P
 
 The mod has its own add-on id, `plugin.video.youtube-paradigm`, and installs
 next to the official YouTube add-on instead of replacing it. Its HTTP server
